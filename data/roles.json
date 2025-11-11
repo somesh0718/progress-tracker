@@ -1,0 +1,20 @@
+{
+  "admin": {
+    "id": "admin",
+    "name": "Administrator",
+    "description": "Full system access with all permissions",
+    "permissions": ["*"]
+  },
+  "manager": {
+    "id": "manager",
+    "name": "Manager",
+    "description": "Management level access with read/write permissions",
+    "permissions": ["users:read", "users:write", "reports:read", "reports:write", "dashboard:read"]
+  },
+  "user": {
+    "id": "user",
+    "name": "Regular User",
+    "description": "Basic user access with read-only permissions",
+    "permissions": ["dashboard:read", "profile:read", "profile:write"]
+  }
+}

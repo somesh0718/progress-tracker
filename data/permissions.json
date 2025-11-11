@@ -1,0 +1,51 @@
+{
+  "users:read": {
+    "id": "users:read",
+    "name": "Read Users",
+    "description": "Permission to view user information",
+    "resource": "users",
+    "action": "read"
+  },
+  "users:write": {
+    "id": "users:write",
+    "name": "Write Users",
+    "description": "Permission to create, update, and delete users",
+    "resource": "users",
+    "action": "write"
+  },
+  "reports:read": {
+    "id": "reports:read",
+    "name": "Read Reports",
+    "description": "Permission to view reports",
+    "resource": "reports",
+    "action": "read"
+  },
+  "reports:write": {
+    "id": "reports:write",
+    "name": "Write Reports",
+    "description": "Permission to create and modify reports",
+    "resource": "reports",
+    "action": "write"
+  },
+  "dashboard:read": {
+    "id": "dashboard:read",
+    "name": "Read Dashboard",
+    "description": "Permission to access dashboard",
+    "resource": "dashboard",
+    "action": "read"
+  },
+  "profile:read": {
+    "id": "profile:read",
+    "name": "Read Profile",
+    "description": "Permission to view own profile",
+    "resource": "profile",
+    "action": "read"
+  },
+  "profile:write": {
+    "id": "profile:write",
+    "name": "Write Profile",
+    "description": "Permission to update own profile",
+    "resource": "profile",
+    "action": "write"
+  }
+}
